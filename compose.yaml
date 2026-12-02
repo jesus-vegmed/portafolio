@@ -1,0 +1,13 @@
+services:
+  portfolio:
+    build:
+      context: .
+    image: jesus-vega-portfolio:local
+    ports:
+      - "8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped

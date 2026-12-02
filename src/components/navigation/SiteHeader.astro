@@ -1,0 +1,42 @@
+---
+import { withBase } from "../../utils/site";
+const links = [
+  { href: "#work", label: "Proyectos" },
+  { href: "#notes", label: "Notas" },
+  { href: "#about", label: "Sobre mí" },
+  { href: "#contact", label: "Contacto" },
+];
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href={withBase("/")} aria-label="Jesús Vega, inicio">
+      <span class="wordmark-mark" aria-hidden="true">JV</span>
+      <span>Jesús Vega<span class="wordmark-period">.</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      {links.map((link) => <a href={withBase(link.href)}>{link.label}</a>)}
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Cambiar tema" aria-pressed="false">
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+        </svg>
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
+        </svg>
+        <span class="sr-only">Cambiar tema claro u oscuro</span>
+      </button>
+      <details class="mobile-nav">
+        <summary>Menú <span aria-hidden="true">+</span></summary>
+        <nav aria-label="Navegación móvil">
+          {links.map((link) => <a href={withBase(link.href)}>{link.label}</a>)}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+<script>
+  import "../../scripts/theme";
+</script>

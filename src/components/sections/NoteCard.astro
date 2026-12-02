@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { withBase } from "../../utils/site";
+
+interface Props {
+  note: CollectionEntry<"notes">;
+}
+
+const { note } = Astro.props;
+const date = new Intl.DateTimeFormat("es-MX", { dateStyle: "medium", timeZone: "UTC" }).format(note.data.publishedAt);
+---
+
+<article class="note-card">
+  <a class="note-link" href={withBase(`/notes/${note.id}/`)}>
+    {note.data.cover
+      ? <img class="note-art-image" src={withBase(note.data.cover)} alt="" width="1200" height="480" loading="lazy" decoding="async" />
+      : <div class="note-art" aria-hidden="true">
+          <span class="note-art-index mono">Nº {String(note.data.publishedAt.getUTCDate()).padStart(2, "0")}</span>
+          <span class="note-art-cross">+</span>
+          <span class="note-art-line"></span>
+        </div>}
+    <div class="note-meta mono"><time datetime={note.data.publishedAt.toISOString()}>{date}</time><span>{note.data.category}</span></div>
+    <h3>{note.data.title}</h3>
+    <p>{note.data.description}</p>
+    <span class="text-link">Leer nota <span aria-hidden="true">↗</span></span>
+  </a>
+</article>

@@ -1,0 +1,15 @@
+---
+import { withBase } from "../../utils/site";
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>Diseñado y construido con atención al detalle.</p>
+    <a href={withBase("#main")}>Volver arriba <span aria-hidden="true">↑</span></a>
+    <span class="footer-year">México · <span id="current-year">2026</span></span>
+  </div>
+</footer>
+<script>
+  const year = document.querySelector("#current-year");
+  if (year) year.textContent = String(new Date().getFullYear());
+</script>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3f0e8"/>
+  <path d="M0 80h1200M0 550h1200M70 0v630M1130 0v630" stroke="#c9c6bc"/>
+  <path d="M70 80h1060v470H70z" fill="none" stroke="#191d24"/>
+  <text x="110" y="145" fill="#65665f" font-family="monospace" font-size="20" letter-spacing="3">PORTAFOLIO / INGENIERÍA DE SOFTWARE</text>
+  <text x="110" y="290" fill="#191d24" font-family="Arial,sans-serif" font-size="68" font-weight="600">Construyendo software</text>
+  <text x="110" y="375" fill="#315fe8" font-family="Arial,sans-serif" font-size="68" font-weight="600">que merece funcionar.</text>
+  <text x="110" y="490" fill="#65665f" font-family="monospace" font-size="22">JESÚS VEGA · MÉXICO</text>
+  <circle cx="1040" cy="140" r="14" fill="#d66b4d"/>
+</svg>

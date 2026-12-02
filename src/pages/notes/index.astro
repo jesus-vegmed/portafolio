@@ -1,0 +1,18 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NoteCard from "../../components/sections/NoteCard.astro";
+import { withBase } from "../../utils/site";
+
+const notes = (await getCollection("notes")).sort(
+  (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
+);
+---
+
+<BaseLayout title="Engineering Notes — Jesús Vega" description="Notas de ingeniería sobre desarrollo de software, sistemas y decisiones técnicas.">
+  <section class="notes-page section-shell">
+    <nav class="breadcrumb mono" aria-label="Ruta de navegación"><a href={withBase("/")}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Engineering Notes</span></nav>
+    <div class="page-heading"><p class="eyebrow mono">CUADERNO TÉCNICO / VOL. 01</p><h1>Engineering Notes</h1><p>Ideas, decisiones y aprendizajes sobre construir software con claridad.</p></div>
+    <div class="notes-grid notes-index-grid">{notes.map((note) => <NoteCard note={note} />)}</div>
+  </section>
+</BaseLayout>

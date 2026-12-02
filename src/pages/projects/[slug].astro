@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { withBase } from "../../utils/site";
+
+export async function getStaticPaths() {
+  return (await getCollection("projects")).map((project) => ({
+    params: { slug: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+const statusLabels = {
+  published: "Publicado",
+  "in-progress": "En desarrollo",
+  academic: "Académico",
+} as const;
+---
+
+<BaseLayout title={`${project.data.title} — Jesús Vega`} description={project.data.summary}>
+  <article class="case-study section-shell">
+    <nav class="breadcrumb mono" aria-label="Ruta de navegación">
+      <a href={withBase("/")}>Inicio</a><span aria-hidden="true">/</span><a href={withBase("/#work")}>Proyectos</a><span aria-hidden="true">/</span><span aria-current="page">{project.data.title}</span>
+    </nav>
+    <header class="case-header">
+      <p class="eyebrow mono">CASO DE ESTUDIO / {String(project.data.order).padStart(2, "0")}</p>
+      <h1>{project.data.title}</h1>
+      <p class="case-summary">{project.data.summary}</p>
+      <div class="case-meta"><span class="status-label"><span class={`status-dot status-${project.data.status}`} aria-hidden="true"></span>{statusLabels[project.data.status]}</span>{project.data.technologies.length > 0 && <ul class="tag-list">{project.data.technologies.map((technology) => <li>{technology}</li>)}</ul>}</div>
+      <div class="case-actions">
+        {project.data.repository && <a class="button button-primary" href={project.data.repository} target="_blank" rel="noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a>}
+        {project.data.demo && <a class="button button-secondary" href={project.data.demo} target="_blank" rel="noreferrer">Visitar demo <span aria-hidden="true">↗</span></a>}
+      </div>
+    </header>
+    <div class="case-content"><Content /></div>
+    <a class="back-link text-link" href={withBase("/#work")}>← Volver a proyectos</a>
+  </article>
+</BaseLayout>

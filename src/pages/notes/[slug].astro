@@ -1,0 +1,31 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { withBase } from "../../utils/site";
+
+export async function getStaticPaths() {
+  return (await getCollection("notes")).map((note) => ({
+    params: { slug: note.id },
+    props: { note },
+  }));
+}
+
+const { note } = Astro.props;
+const { Content } = await render(note);
+const date = new Intl.DateTimeFormat("es-MX", { dateStyle: "long", timeZone: "UTC" }).format(note.data.publishedAt);
+---
+
+<BaseLayout title={`${note.data.title} — Engineering Notes`} description={note.data.description}>
+  <article class="article-page section-shell">
+    <nav class="breadcrumb mono" aria-label="Ruta de navegación"><a href={withBase("/")}>Inicio</a><span aria-hidden="true">/</span><a href={withBase("/notes/")}>Engineering Notes</a><span aria-hidden="true">/</span><span aria-current="page">{note.data.title}</span></nav>
+    <header class="article-header">
+      <p class="eyebrow mono">{note.data.category}</p>
+      <h1>{note.data.title}</h1>
+      <p>{note.data.description}</p>
+      <time class="mono" datetime={note.data.publishedAt.toISOString()}>{date}</time>
+    </header>
+    {note.data.cover && <img class="article-cover" src={withBase(note.data.cover)} alt={note.data.coverAlt ?? ""} width="1200" height="480" fetchpriority="high" decoding="async" />}
+    <div class="article-content"><Content /></div>
+    <a class="back-link text-link" href={withBase("/notes/")}>← Todas las notas</a>
+  </article>
+</BaseLayout>

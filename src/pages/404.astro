@@ -1,0 +1,13 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { withBase } from "../utils/site";
+---
+
+<BaseLayout title="Página no encontrada — Jesús Vega" description="La página que buscas no existe o fue movida.">
+  <section class="not-found section-shell">
+    <p class="eyebrow mono">ERROR / 404</p>
+    <h1>Esta ruta no lleva <em>a ningún sitio.</em></h1>
+    <p>La página que buscas no existe o fue movida.</p>
+    <a class="button button-primary" href={withBase("/")}>Volver al inicio <span aria-hidden="true">↗</span></a>
+  </section>
+</BaseLayout>
