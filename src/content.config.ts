@@ -1,7 +1,9 @@
-import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
+import { defineCollection } from "astro:content";
+import { z } from "astro/zod";
 
 const projects = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),
@@ -9,13 +11,13 @@ const projects = defineCollection({
     featured: z.boolean().default(false),
     status: z.enum(["published", "in-progress", "academic"]),
     technologies: z.array(z.string()),
-    repository: z.string().url().optional(),
-    demo: z.string().url().optional(),
+    repository: z.url().optional(),
+    demo: z.url().optional(),
   }),
 });
 
 const notes = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/notes" }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
