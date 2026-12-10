@@ -9,7 +9,7 @@ const projects = defineCollection({
     summary: z.string(),
     order: z.number(),
     featured: z.boolean().default(false),
-    status: z.enum(["published", "in-progress", "academic"]),
+    status: z.enum(["published", "in-progress", "academic", "proposal"]),
     technologies: z.array(z.string()),
     repository: z.url().optional(),
     demo: z.url().optional(),
