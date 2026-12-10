@@ -1,6 +1,6 @@
 ---
 title: Café Niebla
-summary: Sitio desarrollado con Astro y TypeScript, con automatización, monitoreo y documentación.
+summary: Sitio para una cafetería no operativa, desarrollado individualmente con Astro y TypeScript.
 order: 1
 featured: true
 status: published
@@ -16,11 +16,11 @@ demo: https://jesus-vegmed.github.io/cafe-niebla/
 
 ## Problema
 
-El contexto específico que dio origen al proyecto no está descrito en la información publicada que tengo disponible.
+Café Niebla es un proyecto de software y no corresponde a una cafetería física en operación. El problema de usuario concreto que inspiró el sitio no está documentado.
 
 ## Solución
 
-El proyecto utiliza Astro y TypeScript. Su flujo incluye CI/CD, monitoreo y documentación, según la descripción disponible.
+Desarrollé el proyecto como único autor. El sitio utiliza Astro y TypeScript, con CI/CD, monitoreo y documentación.
 
 ## Arquitectura
 
@@ -36,7 +36,8 @@ La demo se publica en GitHub Pages. El detalle de sus servicios, límites entre 
 
 - [Repositorio de Café Niebla](https://github.com/jesus-vegmed/cafe-niebla)
 - [Demo publicada](https://jesus-vegmed.github.io/cafe-niebla/)
+- Proyecto realizado de manera individual; fui su único autor.
 
 ## Aprendizajes
 
-La descripción disponible confirma automatización, monitoreo y documentación como parte del proyecto. Los aprendizajes específicos no se detallan para evitar atribuir resultados no documentados.
+El proyecto reúne desarrollo individual, automatización, monitoreo y documentación. Los aprendizajes específicos no se detallan para evitar atribuir resultados no documentados.
