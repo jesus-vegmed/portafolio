@@ -74,6 +74,7 @@ em { color: var(--blue); font-style: normal; }
 .hero-topline { padding-bottom: .85rem; border-bottom: 1px solid var(--line); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(18rem, .9fr); align-items: center; gap: clamp(2.5rem, 7vw, 8rem); padding: clamp(4rem, 9vw, 8.5rem) 0 clamp(3.5rem, 8vw, 7.5rem); }
 .hero-copy { max-width: 49rem; }
+.hero-role { margin: -.65rem 0 1.4rem; color: var(--ink); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
 .eyebrow { margin-bottom: 1.4rem; color: var(--muted); font-size: .67rem; letter-spacing: .12em; text-transform: uppercase; }
 .eyebrow-mark { display: inline-block; margin-right: .4rem; color: var(--terracotta); font-size: 1rem; }
 .hero h1 { max-width: 12ch; margin-bottom: 1.7rem; }
@@ -117,6 +118,7 @@ em { color: var(--blue); font-style: normal; }
 .status-dot { width: .45rem; height: .45rem; border-radius: 50%; background: var(--sage); }
 .status-in-progress { background: var(--terracotta); }
 .status-academic { background: var(--blue); }
+.status-proposal { background: var(--terracotta); }
 .project-row p { max-width: 43rem; margin-bottom: .8rem; color: var(--muted); font-size: .9rem; }
 .tag-list { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .tag-list li { padding: .18rem .48rem; border: 1px solid var(--line); color: var(--muted); font-family: var(--font-mono); font-size: .61rem; }
@@ -158,6 +160,7 @@ em { color: var(--blue); font-style: normal; }
 .tech-indicator { width: .5rem; height: .5rem; border-radius: 50%; background: var(--blue); }
 .tech-indicator.current { background: var(--sage); }
 .tech-indicator.learning { background: var(--terracotta); }
+.tech-tools { grid-column: 1 / -1; }
 .tech-note { margin: 1rem 0 0; color: var(--muted); font-size: .61rem; }
 
 .contact-section { display: grid; grid-template-columns: 1fr .8fr; gap: clamp(2rem, 8vw, 8rem); padding-top: clamp(5rem, 10vw, 9rem); padding-bottom: clamp(5rem, 10vw, 9rem); border-top: 1px solid var(--line); }

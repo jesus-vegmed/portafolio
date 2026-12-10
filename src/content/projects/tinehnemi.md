@@ -1,6 +1,6 @@
 ---
 title: Tinehnemi
-summary: Aplicación educativa de Náhuatl con lecciones precargadas y experiencia offline; actualmente en pruebas con estudiantes, aún no publicada.
+summary: Aplicación móvil educativa offline de Náhuatl, probada con 30 estudiantes de últimos semestres de la Normal.
 order: 2
 featured: true
 status: academic
@@ -15,7 +15,7 @@ El proyecto busca apoyar el aprendizaje de Náhuatl. El contexto de investigaci�
 
 ## Solución
 
-Implementé prácticamente toda la aplicación móvil educativa como proyecto académico. Incluye lecciones precargadas para su experiencia offline.
+Desarrollé una app móvil offline con 3 niveles, más de 170 audios de pronunciación, diagnóstico inicial, minijuegos y perfiles con progreso para que docentes de la Sierra Negra aprendan náhuatl.
 
 ## Arquitectura
 
@@ -23,11 +23,11 @@ La información disponible confirma React Native y Expo, además de lecciones pr
 
 ## Decisiones técnicas
 
-Las lecciones precargadas permiten utilizar el contenido sin conexión. No se ha confirmado una estrategia de sincronización con servicios remotos.
+Las lecciones precargadas permiten utilizar el contenido sin conexión. El proyecto fue probado con 30 estudiantes de últimos semestres de la Normal y se ajustó a partir de retroalimentación directa.
 
 ## Resultados verificables
 
-La aplicación está en pruebas por parte de estudiantes y todavía no se ha lanzado al público. No se ha proporcionado un repositorio público o una demo para enlazar.
+La aplicación está en pruebas y todavía no se ha lanzado al público. Presenté el proyecto en un congreso de la Escuela Normal Superior y en un evento de Psicología de la BUAP. No se ha proporcionado un repositorio público o una demo para enlazar.
 
 ## Aprendizajes
 
