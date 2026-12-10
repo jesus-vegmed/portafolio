@@ -1,6 +1,6 @@
 ---
 title: Tinehnemi
-summary: Aplicación educativa de Náhuatl, desarrollada como proyecto académico con experiencia offline.
+summary: Aplicación educativa de Náhuatl con lecciones precargadas y experiencia offline; actualmente en pruebas con estudiantes, aún no publicada.
 order: 2
 featured: true
 status: academic
@@ -11,24 +11,24 @@ technologies:
 
 ## Problema
 
-El proyecto se describe como una aplicación educativa de Náhuatl. El contexto de investigación y el problema de aprendizaje específico no están documentados aquí.
+El proyecto busca apoyar el aprendizaje de Náhuatl. El contexto de investigación y el problema de aprendizaje específico no están documentados aquí.
 
 ## Solución
 
-Una aplicación móvil educativa con experiencia offline, realizada como proyecto académico.
+Implementé prácticamente toda la aplicación móvil educativa como proyecto académico. Incluye lecciones precargadas para su experiencia offline.
 
 ## Arquitectura
 
-La información disponible confirma React Native y Expo. No se especifican servicios, almacenamiento local ni componentes de arquitectura.
+La información disponible confirma React Native y Expo, además de lecciones precargadas. No se especifican servicios ni componentes adicionales de arquitectura.
 
 ## Decisiones técnicas
 
-El soporte offline forma parte del alcance declarado. La estrategia de persistencia y sincronización, si existe, no está confirmada.
+Las lecciones precargadas permiten utilizar el contenido sin conexión. No se ha confirmado una estrategia de sincronización con servicios remotos.
 
 ## Resultados verificables
 
-No se ha proporcionado un repositorio público o una demo para enlazar.
+La aplicación está en pruebas por parte de estudiantes y todavía no se ha lanzado al público. No se ha proporcionado un repositorio público o una demo para enlazar.
 
 ## Aprendizajes
 
-Los aprendizajes concretos no están descritos en la información disponible.
+La implementación de prácticamente toda la aplicación y las pruebas con estudiantes forman parte de la experiencia académica del proyecto. No se atribuyen resultados de evaluación que aún no estén documentados.
